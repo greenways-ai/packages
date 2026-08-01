@@ -1,0 +1,16 @@
+{
+  "schema": "greenways.tap/release/v1",
+  "coordinate": "greenways:audio/supersonic",
+  "version": "0.1.0",
+  "artifact": {
+    "media_type": "application/vnd.greenways.harp",
+    "sha256": "c26d1bf2b1fed79f5a8f1b01cfab57c140275cd35db7719b9ac82e4b0fa258a4",
+    "r2_key": "sha256/c26d1bf2b1fed79f5a8f1b01cfab57c140275cd35db7719b9ac82e4b0fa258a4",
+    "filename": "greenways-audio-supersonic-0.1.0.harp"
+  },
+  "source": {
+    "repository": "https://github.com/greenways-ai/studio-tooling",
+    "commit": "68d48aa659c1e1fe662d127477935e8d9c14222e"
+  },
+  "license": "EPL-2.0"
+}

@@ -1,0 +1,36 @@
+{
+  "signed": {
+    "_type": "targets",
+    "spec_version": "greenways.tap/trust/v1",
+    "version": 1,
+    "expires": "2026-11-02T00:00:00Z",
+    "targets": {
+      "catalog.json": {
+        "sha256": "913deffa125af606e6fc2a82e87589246b9249b75b3cc197a286c7cac478b1c4",
+        "length": 2636
+      },
+      "releases/greenways/audio/supersonic/0.1.0/release.json": {
+        "sha256": "62c1c1f16e445dedf3ff0156b3e9b1338deb56b2749d06e89630ca91e56f1088",
+        "length": 579
+      },
+      "releases/greenways/music/spec/0.1.0/release.json": {
+        "sha256": "f4781c50893abfd69aa779a213625ec983a0bec4381566492a2f3320150f8296",
+        "length": 567
+      },
+      "releases/greenways/studio/runtime/0.1.0/release.json": {
+        "sha256": "d1c4974701ce226df6d31036b3657bdd9955b915a39e4e296a9e7038712ecbe5",
+        "length": 575
+      },
+      "releases/greenways/studio/ui/0.1.0/release.json": {
+        "sha256": "168d9447ebbff519ac6e5a3f0c7fbf78c41d3e890423adf42b33db7ba66dabc9",
+        "length": 565
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "50c498871710d1be06f354a0daf140c75d13928a6c5972e680d2199d65ba0033",
+      "sig": "I2IPrvovugsvT7Wbq1Oq_uknADD2iXrC8mK7Y30aJbgqiCww438w8G5xa4KbRhhlaL-86zj_FHEIeSeAsn1rBw"
+    }
+  ]
+}

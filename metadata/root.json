@@ -1,0 +1,49 @@
+{
+  "signed": {
+    "_type": "root",
+    "spec_version": "greenways.tap/trust/v1",
+    "environment": "staging",
+    "version": 1,
+    "expires": "2027-08-02T00:00:00Z",
+    "keys": {
+      "c43a60bf654c5ee5e4e18baf2da0ede3fd04b53c32ae046716a22359aeb6c11f": {
+        "keytype": "ed25519",
+        "scheme": "ed25519",
+        "keyval": {
+          "crv": "Ed25519",
+          "x": "tlOeUPpojObkKlprDX5xdciBYyEw5pSSBv17HRRQ1vs",
+          "kty": "OKP"
+        }
+      },
+      "50c498871710d1be06f354a0daf140c75d13928a6c5972e680d2199d65ba0033": {
+        "keytype": "ed25519",
+        "scheme": "ed25519",
+        "keyval": {
+          "crv": "Ed25519",
+          "x": "BaWlmV6eBb0oo0Vrk-gCRNAafbRkeCfhTZ2E-6qz4E8",
+          "kty": "OKP"
+        }
+      }
+    },
+    "roles": {
+      "root": {
+        "keyids": [
+          "c43a60bf654c5ee5e4e18baf2da0ede3fd04b53c32ae046716a22359aeb6c11f"
+        ],
+        "threshold": 1
+      },
+      "targets": {
+        "keyids": [
+          "50c498871710d1be06f354a0daf140c75d13928a6c5972e680d2199d65ba0033"
+        ],
+        "threshold": 1
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "c43a60bf654c5ee5e4e18baf2da0ede3fd04b53c32ae046716a22359aeb6c11f",
+      "sig": "Q7c1aASAGWCeLKPN3ylKAh1dCDsGbnyg-5cUIuBn12RfpC5A9qtpSremBlXENtmk3dOgz59BUHse15v_3BOtAA"
+    }
+  ]
+}

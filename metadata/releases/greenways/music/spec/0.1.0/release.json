@@ -1,0 +1,16 @@
+{
+  "schema": "greenways.tap/release/v1",
+  "coordinate": "greenways:music/spec",
+  "version": "0.1.0",
+  "artifact": {
+    "media_type": "application/vnd.greenways.harp",
+    "sha256": "1c9a570597425c62fa2e35c57c3ada4e8f6dfd346546095c1dcbe954c595b2be",
+    "r2_key": "sha256/1c9a570597425c62fa2e35c57c3ada4e8f6dfd346546095c1dcbe954c595b2be",
+    "filename": "greenways-music-spec-0.1.0.harp"
+  },
+  "source": {
+    "repository": "https://github.com/greenways-ai/studio-tooling",
+    "commit": "68d48aa659c1e1fe662d127477935e8d9c14222e"
+  },
+  "license": "EPL-2.0"
+}

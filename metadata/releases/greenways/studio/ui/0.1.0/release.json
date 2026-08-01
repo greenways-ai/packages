@@ -1,0 +1,16 @@
+{
+  "schema": "greenways.tap/release/v1",
+  "coordinate": "greenways:studio/ui",
+  "version": "0.1.0",
+  "artifact": {
+    "media_type": "application/vnd.greenways.harp",
+    "sha256": "2269d7bd2beaee85447c5c8ce9dc57d08237af856dbaefe34bdb3dfa2f1b487f",
+    "r2_key": "sha256/2269d7bd2beaee85447c5c8ce9dc57d08237af856dbaefe34bdb3dfa2f1b487f",
+    "filename": "greenways-studio-ui-0.1.0.harp"
+  },
+  "source": {
+    "repository": "https://github.com/greenways-ai/studio-tooling",
+    "commit": "68d48aa659c1e1fe662d127477935e8d9c14222e"
+  },
+  "license": "EPL-2.0"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@greenways/tap",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test",
+    "build:catalog": "node scripts/build-catalog.mjs",
+    "verify": "npm run check && npm test && npm run build:catalog && node scripts/verify-metadata.mjs && git diff --exit-code -- metadata/catalog.json"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260801.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.118.0"
+  },
+  "engines": {"node": ">=24"},
+  "license": "EPL-2.0"
+}
